@@ -1,0 +1,169 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  background-color: #eeedeb;
+}
+
+nav {
+  position: relative;
+  width: 100%;
+  height: 56px;
+}
+
+nav > div {
+  width: 50%;
+  height: 40px;
+  position: absolute;
+  top: 8px;
+}
+
+nav > div:first-child {
+  left: 8px;
+}
+
+nav > div:last-child {
+  right: 8px;
+  text-align: end;
+}
+
+img {
+  width: 40px;
+}
+
+#profile-pict {
+  width: 80px;
+  border: 4px double white;
+  border-radius: 100%;
+}
+
+header {
+  background-color: #eeedeb;
+  text-align: center;
+  padding: 24px 150px;
+  border-radius: 0 0 50px 50px;
+}
+
+header > button {
+  background-color: #222224;
+  color: #eeedeb;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 24px;
+  font-size: xx-small;
+}
+
+div#skillset {
+  width: 100%;
+  height: 100px;
+  position: relative;
+  top: -50px;
+  z-index: -1;
+  background-color: #fdfdfb;
+  border-radius: 0 0 50px 50px;
+  padding-top: 96px;
+  position: relative;
+}
+
+div#skillset > img {
+  margin: 18px;
+  height: 30px;
+  width: auto;
+  position: absolute;
+}
+
+div#skillset > img:nth-child(1) {
+  left: 40px;
+}
+
+div#skillset > img:nth-child(2) {
+  left: 180px;
+}
+
+div#skillset > img:nth-child(3) {
+  left: 340px;
+}
+
+div#skillset > img:nth-child(4) {
+  left: 500px;
+}
+
+div#skillset > img:nth-child(5) {
+  left: 660px;
+}
+
+div#skillset > img:nth-child(6) {
+  left: 820px;
+}
+
+section#service {
+  background-color: #eeedeb;
+  text-align: center;
+}
+
+section#service > h2 {
+  padding: 24px 320px;
+}
+
+section#service > div {
+  /* background-color: rebeccapurple; */
+  /* margin: 18px; */
+  height: 300px;
+  /* padding: 24px 120px; */
+  width: 100%;
+  position: relative;
+}
+
+section#service > div > div {
+  text-align: start;
+  font-size: small;
+  position: absolute;
+  /* background-color: yellow; */
+  /* margin: 5px; */
+  width: 18%;
+  height: 80%;
+  padding: 12px;
+}
+
+section#service > div > div:nth-child(1) {
+  left: 80px;
+}
+
+section#service > div > div:nth-child(2) {
+  left: 300px;
+}
+
+section#service > div > div:nth-child(3) {
+  right: 300px;
+}
+
+section#service > div > div:nth-child(4) {
+  right: 80px;
+}
+
+footer {
+  text-align: center;
+  background-color: #fdfdfb;
+  border-radius: 50px 50px 0 0;
+  padding: 24px;
+}
+
+footer > div:nth-child(1) {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 100%;
+  background-color: #f0f0ee;
+  position: absolute;
+  transform: translateX(-50%);
+  left: 50%;
+}
+
+footer > div:last-child {
+  padding-top: 60px;
+}
+
+footer > div > h2 {
+  font-size: xx-large;
+  padding: 0 320px;
+}

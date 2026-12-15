@@ -19,7 +19,7 @@ nav > div {
 }
 
 nav > div:first-child {
-  left: 8px;
+  left: 24px;
 }
 
 nav a {
@@ -35,7 +35,7 @@ nav span {
 }
 
 nav > div:last-child {
-  right: 8px;
+  right: 24px;
   text-align: end;
 }
 
@@ -198,4 +198,10 @@ footer > div > h2 {
   padding: 8px 24px;
   background-color: #fcfcfc;
   box-shadow: 0px 0px 1px 2px #eeedeb;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
 }

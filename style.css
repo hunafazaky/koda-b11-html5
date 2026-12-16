@@ -52,8 +52,8 @@ img {
 header {
   background-color: #eeedeb;
   text-align: center;
-  padding: 64px 150px;
-  border-radius: 0 0 50px 50px;
+  padding: 64px 140px;
+  border-radius: 0 0 80px 80px;
 }
 
 header > h1 {
@@ -76,40 +76,41 @@ div#skillset {
   top: -50px;
   z-index: -1;
   background-color: #fdfdfb;
-  border-radius: 0 0 50px 50px;
+  border-radius: 0 0 80px 80px;
   padding-top: 96px;
   position: relative;
 }
 
 div#skillset > img {
+  filter: grayscale(100%);
   margin: 18px;
-  height: 30px;
+  height: 25px;
   width: auto;
   position: absolute;
 }
 
 div#skillset > img:nth-child(1) {
-  left: 40px;
+  left: 60px;
 }
 
 div#skillset > img:nth-child(2) {
-  left: 180px;
+  left: 205px;
 }
 
 div#skillset > img:nth-child(3) {
-  left: 340px;
+  left: 360px;
 }
 
 div#skillset > img:nth-child(4) {
-  left: 500px;
+  right: 400px;
 }
 
 div#skillset > img:nth-child(5) {
-  left: 660px;
+  right: 225px;
 }
 
 div#skillset > img:nth-child(6) {
-  left: 820px;
+  right: 60px;
 }
 
 section#service {
@@ -134,33 +135,31 @@ section#service > div > div {
   text-align: start;
   font-size: small;
   position: absolute;
-  /* background-color: yellow; */
-  /* margin: 5px; */
-  width: 18%;
+  width: 16%;
   height: 80%;
   padding: 12px;
 }
 
 section#service > div > div:nth-child(1) {
-  left: 80px;
+  left: 120px;
 }
 
 section#service > div > div:nth-child(2) {
-  left: 300px;
+  left: 320px;
 }
 
 section#service > div > div:nth-child(3) {
-  right: 300px;
+  right: 320px;
 }
 
 section#service > div > div:nth-child(4) {
-  right: 80px;
+  right: 120px;
 }
 
 footer {
   text-align: center;
   background-color: #fdfdfb;
-  border-radius: 50px 50px 0 0;
+  border-radius: 80px 80px 0 0;
   padding: 24px;
 }
 
@@ -169,7 +168,7 @@ footer > div:first-child {
   height: 40px;
   padding: 10px;
   border-radius: 100%;
-  background-color: #fcfcfc;
+  background-color: #eeedeb;
   position: absolute;
   transform: translateX(-50%);
   left: 50%;

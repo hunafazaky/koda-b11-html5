@@ -161,6 +161,7 @@ footer {
   background-color: #fdfdfb;
   border-radius: 80px 80px 0 0;
   padding: 24px;
+  height: 300px;
 }
 
 footer > div:first-child {
@@ -174,13 +175,43 @@ footer > div:first-child {
   left: 50%;
 }
 
-footer > div:last-child {
+footer > div:nth-child(2) {
   padding-top: 60px;
 }
 
 footer > div > h2 {
   font-size: xx-large;
   padding: 0 320px;
+}
+
+#copyright {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  height: 60px;
+}
+
+#copyright > div {
+  position: absolute;
+  bottom: 0;
+}
+
+#copyright > div:first-child {
+  font-size: small;
+  color: #222224;
+  padding: 0 4px;
+  left: 0;
+}
+
+#copyright > div:last-child {
+  right: 0;
+}
+
+#copyright > div:last-child > a {
+  text-decoration: none;
+  font-size: small;
+  color: #222224;
+  padding: 0 4px;
 }
 
 .btn-black {
